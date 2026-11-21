@@ -1,10 +1,10 @@
-# 📜 Thermal Folio Receipt Architecture
+# Thermal Folio Receipt System
 
-Odyssey implements a thermal receipt verification engine (`/receipt`) modeled after authentic scriptorium records.
+Odyssey implements a thermal receipt verification engine (`/receipt`) modeled after authentic scriptorium dispatch records.
 
 ---
 
-## 1. Visual & DOM Architecture
+## 1. Layout Topology
 
 ```
 [ Hero Fold (100vh) - Wizard Greenlight Door Vector + 3-Click Fluid Reveal ]
@@ -40,9 +40,9 @@ Odyssey implements a thermal receipt verification engine (`/receipt`) modeled af
 
 ---
 
-## 2. Key Technical Inventions
+## 2. Implementation Specifications
 
-1. **Pure CSS Flexbox Body**: No rigid SVG coordinate slicing; dynamically expands for arbitrary line-item counts with zero text clipping.
-2. **Authentic Thermal Jagged Edge**: Bottom tear edge implemented with pure CSS `clip-path: polygon(...)` sawtooth vertices.
-3. **Pure CSS Thermal Barcode**: Vector-sharp Code 128 barcode rendering compatible with industrial handheld optical scanners.
-4. **Print Formatting**: Full `@media print` support rendering high-contrast black-and-white archives on standard physical thermal or A4 printers.
+1. **Pure CSS Flexbox Body**: No rigid coordinate slicing; dynamically expands for arbitrary item counts with zero text clipping or horizontal squishing.
+2. **Thermal Sawtooth Tear Edge**: Authentic bottom edge implemented with pure CSS `clip-path: polygon(...)` sawtooth vertices.
+3. **Pure CSS Thermal Barcode**: Vector-sharp Code 128 barcode rendering compatible with industrial optical barcode scanners.
+4. **Print Formatting**: Native `@media print` support rendering high-contrast black-and-white archives on physical thermal or A4 printers.

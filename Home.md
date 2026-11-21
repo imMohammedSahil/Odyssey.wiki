@@ -1,40 +1,40 @@
-# 🕹️ Odyssey Wiki — Architecture & System Engineering
+# Odyssey Technical Documentation
 
-Welcome to the technical engineering wiki for **Odyssey** — an asynchronous, high-throughput campus stationery requisition and document print pre-ordering platform built with **React 19**, **Vite 8**, **Three.js WebGL spatial cursor**, **Express 5**, and **MongoDB**.
+Engineering architecture and systems reference for **Odyssey** — an asynchronous, high-throughput campus stationery requisition and document print pre-ordering platform built on **React 19**, **Vite 8**, **Three.js WebGL Spatial Cursor**, **Express 5**, and **MongoDB**.
 
 ---
 
-## 🧭 System Overview
+## 1. System Overview
 
 ```
 +---------------------------------------------------------------------------------------+
 |                                    ODYSSEY ECOSYSTEM                                  |
 |                                                                                       |
 |   [ React 19 Frontend ]  <--->  [ Liquid Three.js Blob Cursor ]  <--->  [ Dynamic SVG ]|
-|   (Vite 8 • Lenis Scroll)        (Route-Synced Physics)               (Gothic Vector) |
+|   (Vite 8 / Lenis Scroll)        (Route-Synced Physics Engine)         (Vector Canvas)|
 |              │                                                                        |
 |              ▼                                                                        |
 |   [ Express 5 REST Gateway ]  --->  [ Rate Limiting & Multer ]  --->  [ MongoDB ]     |
-|   (Strict CORS • Sanitized)        (Buffer-Guarded Uploads)          (Strict NoSQL)   |
+|   (Strict CORS / Sanitized)        (Buffer-Guarded Ingestion)        (Strict NoSQL)   |
 +---------------------------------------------------------------------------------------+
 ```
 
 ---
 
-## ⚡ Core Technical Pillars
+## 2. Core Technical Pillars
 
-| Pillar | Technical Stack & Implementation | Documentation |
+| Subsystem | Stack & Technical Implementation | Documentation |
 | :--- | :--- | :--- |
-| **Frontend Architecture** | React 19, Vite 8, React Router v7, Lenis smooth scrolling, Zero layout-shift cards | [[Architecture]] |
-| **WebGL Spatial Engine** | Three.js liquid metal chrome blob cursor, dynamic route-sync physics & viscosity | [[WebGL-Cursor]] |
-| **Payment & Offering Shrine** | Gothic Grim Reaper altar, dynamic client-side UPI QR generator, vector stacking | [[Payment-Ritual]] |
-| **Print & Receipt System** | Thermal paper sawtooth tear, Code 128 thermal barcode, multi-page folio receipts | [[Thermal-Receipt]] |
-| **Security & Governance** | Zero audit vulnerabilities, automated CodeQL AST analysis, Dependabot, CI matrix | [[Security-Governance]] |
+| **Frontend Architecture** | React 19, Vite 8, React Router v7, Lenis smooth scrolling, locked geometry cards | [[Architecture]] |
+| **WebGL Spatial Engine** | Three.js liquid metal chrome blob cursor, dynamic route-synced physics & viscosity | [[WebGL-Cursor]] |
+| **Payment Gateway** | Gothic Grim Reaper altar, client-side dynamic UPI QR generation, vector stacking | [[Payment-Ritual]] |
+| **Print & Receipt System** | Thermal paper sawtooth tear edge, Code 128 barcode engine, multi-page folio receipts | [[Thermal-Receipt]] |
+| **Security & Governance** | Zero npm audit vulnerabilities, CodeQL AST static analysis, Dependabot, CI matrix | [[Security-Governance]] |
 
 ---
 
-## 🚀 Live Services & Deployment
+## 3. Production Deployments & Telemetry
 
 - **Production URL**: [odyssey-official.vercel.app](https://odyssey-official.vercel.app/)
-- **API Health Endpoint**: `/health` (Real-time DB connection telemetry)
-- **CI / CD Pipeline**: GitHub Actions (`.github/workflows/ci.yml` & `codeql.yml`)
+- **API Health Telemetry**: `/health` (Real-time database connection status)
+- **CI / CD Pipelines**: GitHub Actions (`.github/workflows/ci.yml` & `codeql.yml`)

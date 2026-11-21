@@ -1,6 +1,6 @@
-# 💧 Liquid Metal 3D Cursor Architecture
+# WebGL Spatial Cursor Architecture
 
-Odyssey features a continuous, hardware-accelerated **Three.js liquid metal chrome blob cursor** that dynamically morphs and recalibrates across page routes.
+Odyssey implements a continuous, hardware-accelerated **Three.js liquid metal chrome blob cursor** that dynamically recalibrates physics parameters based on the active client route.
 
 ---
 
@@ -22,20 +22,20 @@ Odyssey features a continuous, hardware-accelerated **Three.js liquid metal chro
 
 ---
 
-## 2. Route-to-Cursor Manifest
+## 2. Route-to-Cursor Specification
 
-| Route | Theme & Atmosphere | Cursor Hex & Specs | Physics Characteristics |
+| Route | Atmospheric Domain | Hex Code | Physics Parameters |
 | :--- | :--- | :--- | :--- |
-| **`/`** | Comic Neon & Retro Slate | `#FF70A6` (Brain Pink) | `size: 42, wobble: 0.8, stretch: 0.4` |
-| **`/student`** | Basecamp Zombie Armory | `#FF70A6` (Brain Pink Chrome) | High wobble (`0.85`), 7 droplet splashes |
-| **`/printing`** | Deep Seafoam Print Lab | `#00E599` (Electric Mint) | Ultra-reflective pearl chrome finish |
+| **`/`** | Retro Slate Intro | `#FF70A6` (Brain Pink) | `size: 42, wobble: 0.8, stretch: 0.4` |
+| **`/student`** | Basecamp Requisition | `#FF70A6` (Brain Pink Chrome) | High wobble (`0.85`), 7 droplet splashes |
+| **`/printing`** | Print Laboratory | `#00E599` (Electric Mint) | Ultra-reflective pearl chrome finish |
 | **`/writing`** | Writing Weaponry Crypt | `#45B89E` (Seafoam Jade) | Low lag, crisp reactive trailing |
-| **`/paper`** | Paper & Reams Crypt | `#FF3B47` (Electric Crimson) | High-contrast blood chrome |
+| **`/paper`** | Paper & Reams Crypt | `#FF3B47` (Electric Crimson) | High-contrast crimson chrome |
 | **`/payment`** | Gothic Cemetery Midnight | `#FF2A1B` (Fiery Ember Chrome) | Heavy morph (`0.35`), 8-droplet burst |
 
 ---
 
-## 3. Anti-Selection Defense
+## 3. Anti-Selection Protection
 
 Rapid multi-clicking to burst cursor droplets triggers zero browser text selection glitches:
 - `BlobCursor.css` applies global `user-select: none`.

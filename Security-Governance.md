@@ -1,4 +1,4 @@
-# 🛡️ Security & Governance
+# Security & Governance Specification
 
 Odyssey follows strict enterprise security standards matching **Brainiac** and **Martian**.
 
