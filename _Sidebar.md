@@ -15,4 +15,3 @@
 - [GitHub Repository](https://github.com/imMohammedSahil/Odyssey)
 - [Security Overview](https://github.com/imMohammedSahil/Odyssey/security)
 
-<br/>
