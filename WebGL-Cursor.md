@@ -6,18 +6,16 @@ Odyssey implements a continuous, hardware-accelerated **Three.js liquid metal ch
 
 ## 1. Pipeline Lifecycle
 
-```
-[ Route Change (useLocation) ]
-             │
-             ▼
-[ getCursorConfig(pathname) ]
-             ├── Color & Material (Chrome, Pearl, Jelly, Ink)
-             ├── Viscosity (Size, Wobble, Stretch, Goo, Lag)
-             ├── Ectoplasmic Breathing (Morph, MorphSpeed)
-             └── Droplet Bursts (SplashCount, SplashSpeed, SplashSize)
-             │
-             ▼
-[ <BlobCursor key={pathname} /> ]  (Instant remount & smooth physics recalibration)
+```mermaid
+flowchart TD
+    Route["Route Navigation Event<br/>useLocation Hook"]
+    Resolver["Configuration Resolver<br/>getCursorConfig(pathname)"]
+    Params["Physics & Shader Manifest<br/>Color &bull; Viscosity &bull; Droplets &bull; Morph"]
+    Renderer["Three.js Blob Cursor Component<br/>Hardware-Accelerated WebGL Canvas"]
+
+    Route --> Resolver
+    Resolver --> Params
+    Params --> Renderer
 ```
 
 ---

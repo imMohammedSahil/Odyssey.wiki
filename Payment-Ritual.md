@@ -4,23 +4,20 @@ The payment gateway (`/payment`) is engineered as a gothic altar where transacti
 
 ---
 
-## 1. Stage Layout Matrix
+## 1. Visual Composition & Layering
 
-```
-+-----------------------------------------------------------------------------------+
-|  ODYSSEY GATEWAY                              [ 2 Items • ₹150 ]  [← BACK TO CART] |
-|                                                                                   |
-|                 /\  (Hooded Grim Reaper - Pulsing Emerald Eyes)                   |
-|                /  \                                                               |
-|        [⛓️]   /======\   (Weathered Timber Notice Board)        [🕯️]              |
-|        [🏮]   |  📜  |  <--- Torn Parchment Scroll with dynamic UPI QR            |
-|               | (QR) |       framed by red occult circle & Celtic triquetra       |
-|               +------+                                                            |
-|               | MAKE YOUR OFFERING                                                |
-|               | TO COMPLETE THE RITUAL                                            |
-|         _____/________\______ (Cobblestone base & leather grimoire)               |
-|        (  Cobblestone Road leading to Moonlit Gothic Cemetery Gate  )             |
-+-----------------------------------------------------------------------------------+
+```mermaid
+flowchart TD
+    Backdrop["Vector Landscape Backdrop<br/>graveyard-gate-landscape.svg"]
+    Road["Cobblestone Highway Layer<br/>Moonlit Ground Cast & Perspective"]
+    Shrine["Notice Board & Hooded Reaper<br/>grim-reaper-ritual-board.svg"]
+    Parchment["Torn Parchment Altar<br/>High-Contrast Multiply Blend"]
+    QR["Dynamic UPI QR Component<br/>Client-Side Scannable Vector"]
+
+    Backdrop --> Road
+    Road --> Shrine
+    Shrine --> Parchment
+    Parchment --> QR
 ```
 
 ---

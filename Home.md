@@ -6,17 +6,30 @@ Engineering architecture and systems reference for **Odyssey** — an asynchrono
 
 ## 1. System Overview
 
-```
-+---------------------------------------------------------------------------------------+
-|                                    ODYSSEY ECOSYSTEM                                  |
-|                                                                                       |
-|   [ React 19 Frontend ]  <--->  [ Liquid Three.js Blob Cursor ]  <--->  [ Dynamic SVG ]|
-|   (Vite 8 / Lenis Scroll)        (Route-Synced Physics Engine)         (Vector Canvas)|
-|              │                                                                        |
-|              ▼                                                                        |
-|   [ Express 5 REST Gateway ]  --->  [ Rate Limiting & Multer ]  --->  [ MongoDB ]     |
-|   (Strict CORS / Sanitized)        (Buffer-Guarded Ingestion)        (Strict NoSQL)   |
-+---------------------------------------------------------------------------------------+
+```mermaid
+flowchart TD
+    subgraph Client ["Client Presentation Layer (Vercel Edge &bull; React 19)"]
+        UI["React 19 Application<br/>Vite 8 &bull; Lenis Smooth Scroll"]
+        Cursor["Three.js Spatial Engine<br/>Route-Synced Dynamic Physics"]
+        Vectors["SVG Canvas Layer<br/>Locked-Geometry Vector Shrines"]
+        UI <--> Cursor
+        UI <--> Vectors
+    end
+
+    subgraph Gateway ["Application Gateway (Express 5 &bull; Node.js 20)"]
+        Router["REST Router & Middleware<br/>Whitelisted CORS Validation"]
+        Shield["Rate Limiting & Security<br/>express-rate-limit &bull; Sanitization"]
+        Uploads["Multer Disk Engine<br/>Buffer-Guarded Document Ingestion"]
+        Router --> Shield
+        Router --> Uploads
+    end
+
+    subgraph Persistence ["Persistence Layer"]
+        DB[("MongoDB Database<br/>Mongoose 8 Strict Schemas")]
+    end
+
+    UI -->|JSON REST Transport| Router
+    Shield --> DB
 ```
 
 ---

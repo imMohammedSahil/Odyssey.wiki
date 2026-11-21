@@ -2,18 +2,18 @@
 
 ## 1. High-Level Subsystem Topology
 
-```
-                                      [ Client Browser ]
-                                               │
-                       ┌───────────────────────┴───────────────────────┐
-                       ▼                                               ▼
-         [ Static Assets & SPAs ]                             [ Dynamic REST APIs ]
-            Vercel Edge Network                                 Express 5 Gateway
-            (Vite 8 / React 19)                                (Node.js 20 Runtime)
-                       │                                               │
-                       ▼                                               ▼
-          [ Pure SVG Vector Canvas ]                         [ MongoDB Database ]
-          Gothic Landscapes & Shrine                         Orders, Users, Profiles
+```mermaid
+flowchart TD
+    Client["Client Browser<br/>React 19 &bull; Three.js &bull; Vite 8"]
+    Edge["Edge Network<br/>Vercel Global CDN"]
+    Gateway["API Gateway<br/>Express 5 &bull; Node.js 20"]
+    Database[("Persistence Layer<br/>MongoDB Database")]
+    Storage["File Storage<br/>Buffered Uploads Directory"]
+
+    Client -->|Static Assets| Edge
+    Client -->|REST API Requests| Gateway
+    Gateway -->|Strict Mongoose Schemas| Database
+    Gateway -->|Multipart Ingestion| Storage
 ```
 
 ---
